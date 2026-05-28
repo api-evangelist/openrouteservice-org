@@ -1,0 +1,32 @@
+aid: openrouteservice-org
+name: openrouteservice.org
+description: "Directions, POIs, isochrones, geocoding (+reverse), elevation, and more"
+url: https://openrouteservice.org/
+specificationVersion: '0.20'
+created: '2026-05-28'
+modified: '2026-05-28'
+x-source: public-apis/public-apis
+x-category: "Geocoding"
+x-tier: 3
+x-tier-reason: bulk-registered-from-public-apis
+tags:
+  - Geocoding
+  - Public APIs
+apis:
+  - name: openrouteservice.org
+    description: "Directions, POIs, isochrones, geocoding (+reverse), elevation, and more"
+    humanURL: https://openrouteservice.org/
+    baseURL: https://openrouteservice.org/
+    tags:
+      - Geocoding
+    properties:
+      - type: Documentation
+        url: https://openrouteservice.org/
+common:
+  - type: Website
+    url: https://openrouteservice.org/
+  - type: PublicAPIsListing
+    url: https://github.com/public-apis/public-apis
+maintainers:
+  - FN: Kin Lane
+    email: kin@apievangelist.com
